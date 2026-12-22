@@ -1,5 +1,5 @@
 {
-  "name": "skills",
+  "name": "jasonblanchard",
   "owner": {
     "name": "Jason Blanchard"
   },
@@ -9,8 +9,8 @@
   },
   "plugins": [
     {
-      "name": "dev",
-      "source": "./plugins/dev",
+      "name": "jasonblanchard-dev",
+      "source": "./plugins/jasonblanchard-dev",
       "description": "Skills for building code the way *I* like to do it",
       "version": "0.1.0"
     }
