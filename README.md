@@ -11,11 +11,7 @@ A Claude Code plugin marketplace for sharing skills across repositories.
 ## Install
 
 ```sh
-# from a local checkout
-claude plugin marketplace add ~/projects/skills
-# or, once pushed, from GitHub
-claude plugin marketplace add <owner>/skills
-
+claude plugin marketplace add jasonblanchard/skills
 claude plugin install dev@skills
 ```
 
@@ -24,7 +20,7 @@ To enable it for everyone working in a repo, add this to that repo's `.claude/se
 ```json
 {
   "extraKnownMarketplaces": {
-    "skills": { "source": { "source": "github", "repo": "<owner>/skills" } }
+    "skills": { "source": { "source": "github", "repo": "jasonblanchard/skills" } }
   },
   "enabledPlugins": { "dev@skills": true }
 }

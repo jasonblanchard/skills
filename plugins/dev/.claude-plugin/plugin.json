@@ -1,6 +1,8 @@
 {
   "name": "dev",
-  "description": "Adversarial code review and Effect project bootstrapping skills",
+  "description": "Skills for building code the way *I* like to do it",
   "version": "0.1.0",
-  "author": { "name": "Jason Blanchard" }
+  "author": { "name": "Jason Blanchard" },
+  "homepage": "https://github.com/jasonblanchard/skills",
+  "repository": "https://github.com/jasonblanchard/skills"
 }
